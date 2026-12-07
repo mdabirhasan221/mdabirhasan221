@@ -1,153 +1,133 @@
-<!-- ═══════════ HEADER ═══════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0D1117,40:1F6FEB,100:38C2FF&height=240&section=header&text=MD%20ABIR%20HASAN&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full%20Stack%20Developer%20%E2%80%A2%20Building%20Premium%20Web%20Experiences&descAlignY=60&descSize=18" width="100%"/>
+<img src="./assets/header.svg" width="100%" alt="header"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=1000&color=38C2FF&center=true&vCenter=true&width=700&height=50&lines=Hi+there!+%F0%9F%91%8B+I'm+Abir;I'm+the+silence+you+won't+see+coming;I+turn+caffeine+into+clean+code;Crafting+fast%2C+beautiful%2C+scalable+apps" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=00FF9C&background=0D111700&center=true&vCenter=true&width=720&height=50&lines=%3E+Initializing+developer+profile...;%3E+Hi+there!+I'm+Abir+%F0%9F%91%8B;%3E+I+turn+caffeine+into+clean+code+%E2%98%95;%3E+Building+fast%2C+beautiful%2C+scalable+apps;%3E+Access+granted+%E2%9C%94" alt="Typing SVG" />
 </a>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=mdabirhasan221&label=Profile%20Views&color=1F6FEB&style=for-the-badge" alt="views" />
-<a href="https://github.com/mdabirhasan221?tab=followers"><img src="https://img.shields.io/github/followers/mdabirhasan221?label=Followers&style=for-the-badge&logo=github&color=1F6FEB&labelColor=0D1117" alt="followers" /></a>
-<img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-38C2FF?style=for-the-badge&labelColor=0D1117" alt="status" />
+<img src="https://komarev.com/ghpvc/?username=mdabirhasan221&label=PROFILE+VIEWS&color=00FF9C&style=for-the-badge&labelColor=0D1117" />
+<img src="https://img.shields.io/github/followers/mdabirhasan221?label=FOLLOWERS&style=for-the-badge&logo=github&color=38C2FF&labelColor=0D1117" />
+<img src="https://img.shields.io/badge/STATUS-OPEN_TO_COLLAB-A855F7?style=for-the-badge&labelColor=0D1117" />
 
 <br/><br/>
 
-<a href="#-about"><b>About</b></a> &nbsp;•&nbsp;
-<a href="#-tech-arsenal"><b>Tech</b></a> &nbsp;•&nbsp;
-<a href="#-featured-projects"><b>Projects</b></a> &nbsp;•&nbsp;
-<a href="#-github-analytics"><b>Stats</b></a> &nbsp;•&nbsp;
-<a href="#-lets-connect"><b>Contact</b></a>
+<a href="#-about"><img src="https://img.shields.io/badge/ABOUT-0D1117?style=flat-square&logo=gnometerminal&logoColor=00FF9C" /></a>
+<a href="#-tech-arsenal"><img src="https://img.shields.io/badge/TECH-0D1117?style=flat-square&logo=stackblitz&logoColor=38C2FF" /></a>
+<a href="#-projects"><img src="https://img.shields.io/badge/PROJECTS-0D1117?style=flat-square&logo=github&logoColor=A855F7" /></a>
+<a href="#-stats"><img src="https://img.shields.io/badge/STATS-0D1117?style=flat-square&logo=graphql&logoColor=00FF9C" /></a>
+<a href="#-contact"><img src="https://img.shields.io/badge/CONTACT-0D1117?style=flat-square&logo=maildotru&logoColor=38C2FF" /></a>
 
 </div>
 
 <br/>
 
-<!-- ═══════════ ABOUT ═══════════ -->
 ## 👨‍💻 About
 
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="58%" valign="top">
 
 ```js
+// abir.config.js
 const abir = {
   name: "Md Abir Hasan",
-  alias: "𝓛𝓔𝓝𝓐𝓓𝓗𝓐𝓝",
+  alias: "LENADHAN",
   role: "Full Stack Developer",
   location: "Dhaka, Bangladesh 🇧🇩",
-  currentlyBuilding: "Premium Web Experiences",
-  currentlyLearning: ["Advanced Frameworks", "AI Integrations"],
+  building: "Premium Web Experiences",
+  learning: ["Advanced Frameworks", "AI Integrations"],
   openTo: ["Open Source", "Freelance", "Collaboration"],
+  motto: "I'm the silence you won't see coming.",
   funFact: "I turn caffeine into clean code ☕",
 };
 ```
 
 </td>
-<td width="45%" valign="top">
+<td width="42%" valign="top">
 
-> *"I'm the silence you won't see coming."*
-
-- 🔭 Building premium web experiences
-- 🌱 Exploring AI + modern frameworks
-- 👯 Looking for open source projects
-- 💬 Ask me about code, tech, anything
-- ⚡ Clean code. Fast apps. Zero noise.
+```bash
+$ cat status.txt
+> 🔭 Building   : Premium web apps
+> 🌱 Learning   : AI + modern frameworks
+> 👯 Seeking    : Open source projects
+> 💬 Ask me     : Code, tech, anything
+> ⚡ Mode       : Clean code. Zero noise.
+$ _
+```
 
 </td>
 </tr>
 </table>
 
-<!-- ═══════════ TECH ═══════════ -->
 ## 🛠️ Tech Arsenal
 
 <div align="center">
 
-**Languages**<br/>
+<img src="https://img.shields.io/badge/LANGUAGES-0D1117?style=for-the-badge&labelColor=0D1117&color=00FF9C" /><br/>
 <img src="https://skillicons.dev/icons?i=py,js,ts,html,css&theme=dark" /><br/><br/>
 
-**Frontend**<br/>
+<img src="https://img.shields.io/badge/FRONTEND-0D1117?style=for-the-badge&labelColor=0D1117&color=38C2FF" /><br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,vite,figma&theme=dark" /><br/><br/>
 
-**Backend & Database**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,mongodb,postgres,firebase&theme=dark" /><br/><br/>
+<img src="https://img.shields.io/badge/BACKEND_%26_DATABASE-0D1117?style=for-the-badge&labelColor=0D1117&color=A855F7" /><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,firebase&theme=dark" /><br/><br/>
 
-**Tools & DevOps**<br/>
+<img src="https://img.shields.io/badge/TOOLS_%26_DEVOPS-0D1117?style=for-the-badge&labelColor=0D1117&color=F97316" /><br/>
 <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode,vercel,postman&theme=dark" />
 
 </div>
 
-<!-- ═══════════ PROJECTS ═══════════ -->
-## 🚀 Featured Projects
+## 🚀 Projects
 
+<!-- Nijer repo name din, ba pura section muche din -->
 <div align="center">
 
-<a href="https://github.com/mdabirhasan221/PROJECT_ONE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdabirhasan221&repo=PROJECT_ONE&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38C2FF&icon_color=38C2FF&text_color=c9d1d9" width="48%" />
-</a>
-<a href="https://github.com/mdabirhasan221/PROJECT_TWO">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdabirhasan221&repo=PROJECT_TWO&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38C2FF&icon_color=38C2FF&text_color=c9d1d9" width="48%" />
-</a>
-
-<a href="https://github.com/mdabirhasan221/PROJECT_THREE">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdabirhasan221&repo=PROJECT_THREE&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38C2FF&icon_color=38C2FF&text_color=c9d1d9" width="48%" />
-</a>
-<a href="https://github.com/mdabirhasan221/PROJECT_FOUR">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=mdabirhasan221&repo=PROJECT_FOUR&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38C2FF&icon_color=38C2FF&text_color=c9d1d9" width="48%" />
-</a>
+| 🔥 Project | 📝 Description | 🧰 Stack |
+|:--|:--|:--|
+| **[Project One](https://github.com/mdabirhasan221/PROJECT_ONE)** | Short one-line description | `React` `Node.js` |
+| **[Project Two](https://github.com/mdabirhasan221/PROJECT_TWO)** | Short one-line description | `Next.js` `MongoDB` |
+| **[Project Three](https://github.com/mdabirhasan221/PROJECT_THREE)** | Short one-line description | `Python` `FastAPI` |
 
 </div>
 
-<!-- ═══════════ ANALYTICS ═══════════ -->
-## 📊 GitHub Analytics
+## 📊 Stats
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=mdabirhasan221&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38C2FF&icon_color=38C2FF&text_color=c9d1d9&count_private=true" height="170" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mdabirhasan221&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38C2FF&text_color=c9d1d9" height="170" />
-
-<img src="https://streak-stats.demolab.com?user=mdabirhasan221&theme=tokyonight&hide_border=true&background=0D1117&ring=38C2FF&fire=38C2FF&currStreakNum=c9d1d9&sideNums=c9d1d9&currStreakLabel=38C2FF&sideLabels=38C2FF&dates=8b949e" width="70%" />
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=mdabirhasan221&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=38C2FF&line=38C2FF&point=ffffff&area=true&area_color=1F6FEB" width="100%" />
+<img src="./profile-summary-card-output/tokyonight/3-stats.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/2-most-commit-language.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/4-productive-time.svg" width="49%" />
+<img src="./profile-summary-card-output/tokyonight/0-profile-details.svg" width="98%" />
 
 </div>
 
-<details>
-<summary><b>🏆 GitHub Trophies (click to expand)</b></summary>
-<br/>
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=mdabirhasan221&theme=onedark&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
-</div>
-</details>
-
-<!-- ═══════════ SNAKE ═══════════ -->
 ## 🐍 Contribution Snake
 
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdabirhasan221/mdabirhasan221/output/github-contribution-grid-snake-dark.svg" />
-    <img alt="Snake Animation" src="https://raw.githubusercontent.com/mdabirhasan221/mdabirhasan221/output/github-contribution-grid-snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdabirhasan221/mdabirhasan221/output/snake-dark.svg" />
+    <img alt="snake" src="https://raw.githubusercontent.com/mdabirhasan221/mdabirhasan221/output/snake.svg" />
   </picture>
 </div>
 
-<!-- ═══════════ CONNECT ═══════════ -->
-## 🤝 Let's Connect
+## 🤝 Contact
 
 <div align="center">
 
 <a href="https://github.com/mdabirhasan221"><img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=white" /></a>
 <a href="https://linkedin.com/in/YOUR_USERNAME"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 <a href="mailto:your.email@example.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-<a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-38C2FF?style=for-the-badge&logo=googlechrome&logoColor=0D1117" /></a>
+<a href="https://YOUR_PORTFOLIO.com"><img src="https://img.shields.io/badge/Portfolio-00FF9C?style=for-the-badge&logo=googlechrome&logoColor=0D1117" /></a>
 <a href="https://facebook.com/YOUR_USERNAME"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 
 <br/><br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=4000&pause=1500&color=8B949E&center=true&vCenter=true&width=500&lines=Open+to+freelance+%26+collaboration;Let's+build+something+great+together+%F0%9F%9A%80" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=15&duration=4000&pause=1500&color=8B949E&background=0D111700&center=true&vCenter=true&width=520&lines=Open+to+freelance+%26+collaboration;Let's+build+something+great+together+%F0%9F%9A%80" />
 
 </div>
 
-<!-- ═══════════ FOOTER ═══════════ -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:1F6FEB,100:38C2FF&height=130&section=footer" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:010409,50:1F6FEB,100:00FF9C&height=130&section=footer" width="100%"/>
