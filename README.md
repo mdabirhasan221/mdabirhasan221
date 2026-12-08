@@ -82,8 +82,7 @@ $ _
 
 | 🔥 Project | 📝 Description | 🧰 Stack |
 |:--|:--|:--|
-| **[Project One](https://github.com/mdabirhasan221/PROJECT_ONE)** | Short one-line description | `HTML` `CSS` `JS` |
-| **[Project Two](https://github.com/mdabirhasan221/PROJECT_TWO)** | Short one-line description | `Python` |
+| **[DOMAIN SCANNER](https://github.com/mdabirhasan221/Domain-Scanner.git)** | Advanced Domain Scanning Tool | `Python` |
 
 </div>
 
